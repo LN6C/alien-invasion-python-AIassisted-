@@ -1,0 +1,109 @@
+<mxfile host="Electron">
+  <diagram name="第 1 页" id="7MiEl3WkDldlIYltBUkO">
+    <mxGraphModel dx="942" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-58" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="游戏开始(点击piay按钮后)" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="结束游戏" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-59" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="初始化游戏" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-60" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-22" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="主循环" vertex="1">
+          <mxGeometry height="80" width="80" x="374" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-61" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="响应鼠标按键" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-62" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="游戏激活，开始调整飞船，子弹，外星人位置" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-39" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="更新屏幕图像，每秒60帧" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-76" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="是" vertex="1">
+          <mxGeometry height="30" width="40" x="300" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-63" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="更新UI数据(显示分数，剩余外星人数量，飞船生命值)" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-53" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="oc3rSgrcpHdxdKUydN3i-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-64" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-52" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="生命值是否为0" vertex="1">
+          <mxGeometry height="80" width="80" x="374" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-65" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="否" vertex="1">
+          <mxGeometry height="30" width="40" x="394" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-67" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-66">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-71" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-70">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-56" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="外星人是否全灭" vertex="1">
+          <mxGeometry height="80" width="80" x="374" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-69" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-68">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-66" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="是" vertex="1">
+          <mxGeometry height="30" width="40" x="240" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-74" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="生成下一波" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-73" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-70" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="否" vertex="1">
+          <mxGeometry height="30" width="40" x="540" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-75" edge="1" parent="1" source="oc3rSgrcpHdxdKUydN3i-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oc3rSgrcpHdxdKUydN3i-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oc3rSgrcpHdxdKUydN3i-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="生命值减1，生成下一波" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="840" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
