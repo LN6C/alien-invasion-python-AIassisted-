@@ -13,3 +13,6 @@ A learning project following the book *Python Crash Course* by Eric Matthes.
 
 ## Status
 Completed as part of Python fundamentals practice. Moving on to Java for college studies.
+
+## Flowchart
+- `alien_invasion_flowchart.drawio` - 游戏逻辑流程图（学习阶段绘制）
